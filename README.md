@@ -6,7 +6,7 @@
 [![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-> **Cybersecurity Researcher & Ethical Hacker Portfolio**  
+> **Cybersecurity Researcher & Ethical Hacker Portfolio**
 > A modern, interactive portfolio website featuring Matrix-style animations, dynamic content, and a cyberpunk aesthetic.
 
 ## 🌟 Features
@@ -45,16 +45,17 @@
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/HackerG3121/hackerg3121.github.io.git
    ```
-
 2. **Navigate to the project directory**
+
    ```bash
    cd hackerg3121.github.io
    ```
-
 3. **Open in your browser**
+
    ```bash
    # Simply open index.html in your browser
    # Or use a local server:
@@ -136,6 +137,7 @@ speed = 1;      // Animation speed
 ## 🔒 Security Features Showcase
 
 This portfolio highlights expertise in:
+
 - Ethical Hacking
 - Penetration Testing
 - Network Security
@@ -162,7 +164,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **Giri A**
 
-- GitHub: [@HackerG4544](https://github.com/HackerG3121)
+- GitHub: [@HackerG](https://github.com/HackerG3121)3121
 - Email: giriarumugam3121@gmail.com
 
 ## 🙏 Acknowledgments
@@ -188,9 +190,3 @@ No known issues at this time. Please report any bugs you find!
 ---
 
 <div align="center">
-
-**⭐ Star this repo if you find it useful! ⭐**
-
-Made with 💙 and ☕ by Giri A
-
-</div>
