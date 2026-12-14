@@ -95,3 +95,39 @@ navLinks.querySelectorAll("a").forEach((link) => {
         hamburger.setAttribute("aria-expanded", false);
     });
 });
+
+
+
+/* ===========================
+   CANTACT MAIL
+=========================== */
+
+const contactForm = document.querySelector(".contact-card form");
+const formStatus = document.getElementById("formStatus");
+
+contactForm.addEventListener("submit", async (e) => {
+	e.preventDefault();
+	const button = contactForm.querySelector(".submit-btn");
+	button.disabled = true;
+	formStatus.textContent = "Sending...";
+
+	try {
+		const response = await fetch("https://api.web3forms.com/submit", {
+			method: "POST",
+			headers: { Accept: "application/json" },
+			body: new FormData(contactForm)
+		});
+		const result = await response.json();
+
+		if (result.success) {
+			formStatus.textContent = "Message sent. Thank you!";
+			contactForm.reset();
+		} else {
+			formStatus.textContent = "Message not sent. Please email me directly.";
+		}
+	} catch (error) {
+		formStatus.textContent = "Network error. Please try again.";
+	}
+
+	button.disabled = false;
+});

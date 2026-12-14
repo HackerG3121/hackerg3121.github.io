@@ -67,7 +67,7 @@ body::before {
     top:       50%;
     left:      50%;
     transform: translate(-50%, -50%);
-    z-index:   -1;
+    z-index:   -2;
 }
 
 .bg-logo img {
@@ -821,6 +821,8 @@ section {
 ============================================================ */
 @media (max-width: 1025px) {
 
+    .hamburger {display: none;}
+
     body { padding-top: 70px; }
 
     /* Navbar */
@@ -845,6 +847,8 @@ section {
    RESPONSIVE — MOBILE (max 769px)
 ============================================================ */
 @media (max-width: 769px) {
+
+    .hamburger {display: none;}
 
     body { padding-top: 0; }
 
@@ -1162,6 +1166,7 @@ section {
 ============================================================ */
 @media (max-width: 426px) {
 
+    .hamburger       {display: none;}
     .hero-left h1    { font-size: 1.4rem; }
     .hero-right      { width: 170px; height: 185px; }
     .image-box img   { width: 160px; }
